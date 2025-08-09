@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luyện IELTS Writing Task 1 - Bar Chart (25 câu)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f4f8;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            min-height: 100vh;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+        .lesson-container {
+            background-color: #ffffff;
+            border-radius: 1.5rem;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            padding: 2.5rem;
+            width: 100%;
+            max-width: 900px;
+            margin-top: 20px;
+        }
+        .slide-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #2d3748;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+        .slide-content {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            color: #4a5568;
+            margin-bottom: 1.5rem;
+        }
+        .interactive-section textarea {
+            width: 100%;
+            min-height: 100px;
+            padding: 1rem;
+            border: 1px solid #e2e8f0;
+            border-radius: 0.75rem;
+            font-size: 1rem;
+            resize: vertical;
+            transition: all 0.2s ease;
+        }
+        .interactive-section textarea:focus {
+            outline: none;
+            border-color: #4299e1;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5);
+        }
+        .correct-answer-box {
+            background-color: #d4edda;
+            color: #155724;
+            padding: 1rem;
+            border-radius: 0.75rem;
+            margin-top: 1rem;
+            font-weight: 600;
+            line-height: 1.5;
+            display: none;
+        }
+        .button {
+            padding: 0.8rem 1.5rem;
+            border-radius: 0.75rem;
+            font-weight: 700;
+            cursor: pointer;
+            transition: background-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        .button:hover:enabled {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        .button:disabled {
+            opacity: 0.6;
+            cursor: not-allowed;
+            transform: none;
+            box-shadow: none;
+        }
+        .submit-button {
+            background-color: #2563eb;
+            color: white;
+        }
+        .next-button {
+            background-color: #48bb78;
+            color: white;
+        }
+        .final-message {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2d3748;
+            text-align: center;
+            margin-top: 2rem;
+        }
+        .restart-button {
+            background-color: #f6ad55;
+            color: white;
+            margin-top: 1rem;
+        }
+        .restart-button:hover:enabled {
+            background-color: #ed8936;
+        }
+    </style>
+</head>
+<body>
+    <div class="lesson-container">
+        <h1 class="text-3xl font-extrabold text-center text-gray-800 mb-6">Luyện IELTS Writing Task 1 - Bar Chart (25 câu)</h1>
+
+        <div id="lesson-slides">
+            <div id="slide-0" class="lesson-slide">
+                <h2 class="slide-title">Slide 1: Bắt đầu luyện tập</h2>
+                <p class="slide-content">Chào mừng bạn đến với 25 bài luyện viết câu mô tả biểu đồ cột. Hãy đọc kỹ gợi ý và viết câu trả lời của bạn, sau đó nhấn "Nộp bài" để xem đáp án mẫu.</p>
+            </div>
+
+            <div id="slide-1" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 1</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Doanh số bán hàng của sản phẩm A tăng mạnh từ 100 lên 500 đơn vị."</p>
+                    <textarea id="q1-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="1">Nộp bài</button>
+                    <div id="q1-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The sales of product A increased sharply from 100 to 500 units.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-2" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 2</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Doanh số của sản phẩm B gấp đôi sản phẩm C."</p>
+                    <textarea id="q2-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="2">Nộp bài</button>
+                    <div id="q2-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The sales of product B were double that of product C.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-3" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 3</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Tỷ lệ sử dụng xe đạp giảm nhẹ, trong khi xe máy tăng mạnh."</p>
+                    <textarea id="q3-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="3">Nộp bài</button>
+                    <div id="q3-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The proportion of bicycle usage fell slightly, whereas the figure for motorcycles rose dramatically.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-4" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 4</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Chi tiêu cho thực phẩm chiếm tỷ lệ lớn nhất."</p>
+                    <textarea id="q4-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="4">Nộp bài</button>
+                    <div id="q4-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Spending on food constituted the largest proportion of total household expenses.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-5" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 5</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Sản lượng nông nghiệp của Quốc gia A luôn cao nhất trong suốt giai đoạn."</p>
+                    <textarea id="q5-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="5">Nộp bài</button>
+                    <div id="q5-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Agricultural output in Country A remained highest throughout the entire period.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-6" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 6</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu phức: "Số lượng sinh viên năm nhất tăng. Số lượng sinh viên năm cuối giảm."</p>
+                    <textarea id="q6-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="6">Nộp bài</button>
+                    <div id="q6-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>While the number of first-year students increased, the figure for final-year students declined.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-7" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 7</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Tỷ lệ sử dụng Internet ở độ tuổi 18-25 là cao nhất."</p>
+                    <textarea id="q7-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="7">Nộp bài</button>
+                    <div id="q7-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Internet usage was highest among the 18-25 age group.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-8" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 8</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Số lượng người đi làm bằng xe bus nhiều hơn xe hơi."</p>
+                    <textarea id="q8-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="8">Nộp bài</button>
+                    <div id="q8-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The number of people who commuted by bus was higher than the number who used their car.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-9" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 9</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Chi tiêu cho nhà ở chiếm một phần đáng kể trong tổng chi phí."</p>
+                    <textarea id="q9-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="9">Nộp bài</button>
+                    <div id="q9-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Spending on housing made up a significant portion of the total expenses.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-10" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 10</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu Overview: "Số sách được mượn từ Thư viện Quốc gia là cao nhất, Thư viện Công cộng là thấp nhất."</p>
+                    <textarea id="q10-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="10">Nộp bài</button>
+                    <div id="q10-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Overall, the National Library had the highest number of borrowed books, while the Public Library had the lowest.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-11" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 11</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Lượng sách mượn từ Thư viện Quốc gia cao hơn bảy lần so với Thư viện Công cộng."</p>
+                    <textarea id="q11-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="11">Nộp bài</button>
+                    <div id="q11-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The number of books borrowed from the National Library was more than seven times higher than the figure for the Public Library.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-12" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 12</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu phức: "Thư viện Thành phố và Đại học có số lượng sách mượn tương đối giống nhau."</p>
+                    <textarea id="q12-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="12">Nộp bài</button>
+                    <div id="q12-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The number of books borrowed from the City and University libraries was relatively similar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-13" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 13</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Thư viện Quốc gia là nơi phổ biến nhất, với 80.000 cuốn sách được mượn."</p>
+                    <textarea id="q13-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="13">Nộp bài</button>
+                    <div id="q13-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The National Library was by far the most popular, with 80,000 books borrowed in 2014.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-14" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 14</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Sự chênh lệch giữa Thư viện Quốc gia và Thư viện Công cộng là đáng kể."</p>
+                    <textarea id="q14-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="14">Nộp bài</button>
+                    <div id="q14-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The gap in book borrowing between the National and Public libraries was significant.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-15" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 15</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Sản lượng của công nghiệp và dịch vụ tăng từ 1960 đến 2000."</p>
+                    <textarea id="q15-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="15">Nộp bài</button>
+                    <div id="q15-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The output of both the industry and services sectors increased from 1960 to 2000.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-16" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 16</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Nông nghiệp chiếm tỷ lệ lớn nhất vào năm 1960."</p>
+                    <textarea id="q16-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="16">Nộp bài</button>
+                    <div id="q16-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Agriculture constituted the largest share of the GDP in 1960.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-17" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 17</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Tỷ lệ tham gia vào các hoạt động giải trí của bé gái luôn cao hơn bé trai."</p>
+                    <textarea id="q17-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="17">Nộp bài</button>
+                    <div id="q17-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The participation rate in leisure activities was always higher for girls compared to boys.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-18" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 18</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Số lượng trẻ em xem TV nhiều hơn hẳn so với các hoạt động khác."</p>
+                    <textarea id="q18-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="18">Nộp bài</button>
+                    <div id="q18-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>Watching TV was by far the most popular activity, exceeding all other leisure pursuits.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-19" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 19</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Số tiền thu được từ game trên điện thoại tăng đột ngột từ năm 2000 đến 2006."</p>
+                    <textarea id="q19-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="19">Nộp bài</button>
+                    <div id="q19-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The revenue from mobile phone games saw a dramatic increase between 2000 and 2006.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-20" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 20</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Doanh thu từ handheld games luôn cao hơn các loại game khác."</p>
+                    <textarea id="q20-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="20">Nộp bài</button>
+                    <div id="q20-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The revenue from handheld games was consistently higher than that of all other game categories.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-21" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 21</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu phức: "Doanh thu từ game online tăng. Doanh thu từ console games giảm."</p>
+                    <textarea id="q21-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="21">Nộp bài</button>
+                    <div id="q21-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>While the revenue from online games saw an increase, the figure for console games decreased.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-22" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 22</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Doanh thu từ handheld games đạt đỉnh vào năm 2006."</p>
+                    <textarea id="q22-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="22">Nộp bài</button>
+                    <div id="q22-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The revenue from handheld games peaked in 2006.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-23" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 23</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu so sánh: "Sự chênh lệch về doanh thu giữa online games và console games là không đáng kể."</p>
+                    <textarea id="q23-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="23">Nộp bài</button>
+                    <div id="q23-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>There was a marginal difference between the revenue from online games and console games.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="slide-24" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 24</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu phức: "Doanh thu từ console games giảm mạnh. Nó đã phục hồi nhẹ vào cuối giai đoạn."</p>
+                    <textarea id="q24-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="24">Nộp bài</button>
+                    <div id="q24-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The revenue from console games saw a sharp decline, after which it recovered slightly by the end of the period.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div id="slide-25" class="lesson-slide hidden">
+                <h2 class="slide-title">Bài luyện tập 25</h2>
+                <div class="interactive-section mt-8 p-4 bg-blue-50 rounded-lg border border-blue-200">
+                    <p class="font-semibold text-blue-800 mb-4">Viết câu miêu tả: "Sản lượng của nông nghiệp giảm, trong khi dịch vụ tăng lên."</p>
+                    <textarea id="q25-answer" placeholder="Hãy viết câu trả lời của bạn..."></textarea>
+                    <button class="submit-button button mt-4" data-quiz-id="25">Nộp bài</button>
+                    <div id="q25-correct-answer" class="correct-answer-box">
+                        <p class="font-bold">Đáp án mẫu Band 7:</p>
+                        <p>The agricultural output saw a decline, whereas the services sector saw a rise.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div id="final-screen" class="lesson-slide hidden">
+                <h2 class="slide-title">Hoàn Thành Bài Giảng!</h2>
+                <p class="final-message">🎉 Chúc mừng! Bạn đã hoàn thành 25 bài luyện tập Bar Chart.</p>
+                <button id="restart-lesson-button" class="button restart-button w-full mt-8">Học Lại Bài Giảng</button>
+            </div>
+        </div>
+
+        <div class="flex justify-between items-center mt-8">
+            <button id="prev-slide-button" class="button lesson-nav-button" disabled>Slide Trước</button>
+            <span id="slide-indicator" class="text-lg font-semibold text-gray-700">Slide 1 / 26</span>
+            <button id="next-slide-button" class="button lesson-nav-button">Slide Tiếp Theo</button>
+        </div>
+    </div>
+
+    <script>
+        let currentSlideIndex = 0;
+        const slides = document.querySelectorAll('.lesson-slide');
+        const prevButton = document.getElementById('prev-slide-button');
+        const nextButton = document.getElementById('next-slide-button');
+        const slideIndicator = document.getElementById('slide-indicator');
+        const restartLessonButton = document.getElementById('restart-lesson-button');
+        const totalLessonSlides = slides.length - 1;
+        
+        function showSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.add('hidden');
+                if (i === index) {
+                    slide.classList.remove('hidden');
+                }
+            });
+
+            prevButton.disabled = (index === 0);
+            
+            if (index < totalLessonSlides) {
+                nextButton.classList.remove('hidden');
+            } else {
+                nextButton.classList.add('hidden');
+            }
+
+            if (index < totalLessonSlides) {
+                slideIndicator.textContent = `Slide ${index + 1} / ${totalLessonSlides}`;
+            } else {
+                slideIndicator.textContent = `Hoàn thành!`;
+            }
+        }
+
+        prevButton.addEventListener('click', () => {
+            if (currentSlideIndex > 0) {
+                currentSlideIndex--;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        nextButton.addEventListener('click', () => {
+            if (currentSlideIndex < totalLessonSlides) {
+                currentSlideIndex++;
+                showSlide(currentSlideIndex);
+            }
+        });
+
+        restartLessonButton.addEventListener('click', () => {
+            currentSlideIndex = 0;
+            showSlide(currentSlideIndex);
+            document.querySelectorAll('textarea').forEach(textarea => {
+                textarea.value = '';
+                textarea.disabled = false;
+            });
+            document.querySelectorAll('.submit-button').forEach(button => {
+                button.disabled = false;
+            });
+            document.querySelectorAll('.correct-answer-box').forEach(answerBox => {
+                answerBox.style.display = 'none';
+            });
+        });
+
+        document.querySelectorAll('.submit-button').forEach(button => {
+            button.addEventListener('click', (e) => {
+                const quizId = e.target.dataset.quizId;
+                const answerBox = document.getElementById(`q${quizId}-correct-answer`);
+                answerBox.style.display = 'block';
+            });
+        });
+
+        showSlide(currentSlideIndex);
+    </script>
+</body>
+</html>
